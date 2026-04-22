@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ritesh Biswakarma — Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<nav>
+  <a href="#" class="nav-wordmark">Ritesh<sup>portfolio</sup></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#mastery">Skills</a></li>
+    <li><a href="#log">Study Log</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-pill">Open to work</div>
+</nav>
+
+<section id="hero">
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-left">
+    <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>MSc IT · London · Data Analyst in Training</div>
+    <h1 class="hero-name">Ritesh<span class="line2">Biswa<em>karma</em></span></h1>
+    <p class="hero-role"><strong>Becoming a data analyst</strong> — one 2-hour session at a time. Every skill earned. Every hour logged. Every step tracked right here.</p>
+    <div class="hero-metrics">
+      <div class="metric"><div class="metric-val" id="h-hours">0<span class="sup">h</span></div><div class="metric-lbl">Hours Studied</div></div>
+      <div class="metric"><div class="metric-val" id="h-streak">0<span class="sup">🔥</span></div><div class="metric-lbl">Day Streak</div></div>
+      <div class="metric"><div class="metric-val" id="h-topics">0</div><div class="metric-lbl">Topics Active</div></div>
+    </div>
+    <div class="hero-actions">
+      <a href="mailto:riteshrapal546@gmail.com" class="btn-lime">Get in Touch</a>
+      <a href="https://www.linkedin.com/in/ritesh-biswakarma-627a60246/" target="_blank" class="btn-ghost">LinkedIn</a>
+      <a href="#log" class="btn-ghost">View Study Log →</a>
+    </div>
+  </div>
+  <div class="hero-photo-panel">
+    <div class="photo-deco"></div>
+    <div class="photo-frame">
+      <div class="photo-frame-border">
+        <div class="photo-inner">
+          <img id="profile-img" src="" alt="Ritesh" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;display:none;">
+          <div class="photo-placeholder" id="photo-placeholder">
+            <div class="photo-initials">RB</div>
+            <div class="photo-name-tag">
+              <span class="pname">Ritesh Biswakarma</span>
+              <span class="ptitle">Data Analyst · MSc IT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="photo-corner"></div>
+      <div class="float-badge fb-left"><div class="fb-dot lime"></div>Studying daily</div>
+      <div class="float-badge fb-right"><div class="fb-dot lime"></div>London 🇬🇧</div>
+      <label class="photo-upload-btn" title="Upload your photo">
+        📷 Upload Photo
+        <input type="file" id="photo-upload-input" accept="image/*" hidden>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="s-label reveal">About Me</p>
+    <h2 class="sh reveal">Who I <em>am.</em><br><s>Really.</s></h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm <strong>Ritesh Biswakarma</strong> — a Nepali-born, London-based student on a focused journey from computer science graduate to <em>data analyst</em>.</p>
+        <p>My <strong>BCA from Sikkim Manipal University</strong> gave me the computational foundation. My current <strong>MSc in Information Technology at the University of West Scotland</strong> in London is sharpening the systems thinking.</p>
+        <p>I don't have a job in data yet. But I'm <em>building toward it every single day</em> — 2 hours of structured study, logged publicly right here so you can see exactly where I stand.</p>
+        <div class="contact-strip">
+          <a href="mailto:riteshrapal546@gmail.com" class="cc">✉ riteshrapal546@gmail.com</a>
+          <a href="tel:+447350190108" class="cc">📞 +44 7350 190108</a>
+          <a href="https://www.linkedin.com/in/ritesh-biswakarma-627a60246/" target="_blank" class="cc">💼 LinkedIn</a>
+        </div>
+      </div>
+      <div class="about-cards reveal">
+        <div class="acard"><div class="acard-head">Location</div><p>London UB5 6LB, England 🇬🇧 · Eligible to work in the UK ✓</p></div>
+        <div class="acard"><div class="acard-head">Daily Commitment</div><p>2+ hours of structured data study every single day — logged here publicly.</p></div>
+        <div class="acard"><div class="acard-head">Goal</div><p>Land a junior data analyst role in London. Transparent, documented, committed.</p></div>
+        <div class="acard"><div class="acard-head">Learning Stack</div><p>Python · SQL · Pandas · Excel · Statistics · Data Visualisation</p></div>
+        <div class="acard"><div class="acard-head">Strengths</div><p>Team discipline · Pattern recognition · Communication · Time management</p></div>
+      </div>
+      <div class="about-portrait reveal">
+        <div class="ap-img-wrap">
+          <div class="ap-initials">RB</div>
+          <div class="ap-label">London, UK</div>
+          <div class="ap-bottom">
+            <span class="ap-bottom-name">Ritesh Biswakarma</span>
+            <span class="ap-bottom-sub">Data Analyst in Training</span>
+          </div>
+        </div>
+        <div class="ap-stat-strip">
+          <div class="ap-stat"><span class="ap-stat-n" id="ap-hours">0</span><span class="ap-stat-l">Hours</span></div>
+          <div class="ap-stat"><span class="ap-stat-n" id="ap-streak">0</span><span class="ap-stat-l">Streak</span></div>
+          <div class="ap-stat"><span class="ap-stat-n" id="ap-topics">0</span><span class="ap-stat-l">Topics</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <p class="s-label reveal">Academic Background</p>
+    <h2 class="sh reveal">Where I <em>studied.</em></h2>
+    <div class="edu-timeline">
+      <div class="edu-item reveal">
+        <div class="edu-dot-col"><div class="edu-dot"></div><div class="edu-line"></div></div>
+        <div class="edu-card">
+          <span class="edu-badge badge-current">Current · 2025 – Present</span>
+          <h3 class="edu-degree">MSc in Information Technology</h3>
+          <p class="edu-school">University of West Scotland — London Campus</p>
+          <p class="edu-year">📍 London, England · Full-time</p>
+        </div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-dot-col"><div class="edu-dot past"></div><div class="edu-line"></div></div>
+        <div class="edu-card">
+          <span class="edu-badge badge-done">Completed · 2021 – 2024</span>
+          <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+          <p class="edu-school">Sikkim Manipal University — Majhitar, India</p>
+          <p class="edu-year">📍 Majhitar, Sikkim · Full-time</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mastery">
+  <div class="wrap">
+    <p class="s-label reveal">Data Analysis Toolkit</p>
+    <h2 class="sh reveal">What I'm <em>learning</em> & <em>building.</em></h2>
+    <div class="tk-grid reveal">
+      <div class="tk-card tk-wide"><div class="tk-icon">🐍</div><h3 class="tk-name" data-topic="Python Basics">Python for Data</h3><p class="tk-desc">Core language for data analysis. Variables, loops, functions, file I/O, and data structures.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">🐼</div><h3 class="tk-name" data-topic="Pandas & NumPy">Pandas & NumPy</h3><p class="tk-desc">DataFrames, groupby, merges, reshaping.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">🗄️</div><h3 class="tk-name" data-topic="SQL">SQL</h3><p class="tk-desc">SELECT, JOIN, GROUP BY, subqueries.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">📊</div><h3 class="tk-name" data-topic="Data Visualisation">Data Visualisation</h3><p class="tk-desc">Matplotlib, Seaborn, Plotly.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">📈</div><h3 class="tk-name" data-topic="Statistics">Statistics</h3><p class="tk-desc">Mean, median, distributions, correlation, hypothesis testing.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">🧹</div><h3 class="tk-name" data-topic="Data Cleaning">Data Cleaning</h3><p class="tk-desc">Handling missing values, duplicates, fixing types.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">📋</div><h3 class="tk-name" data-topic="Excel / Spreadsheets">Excel & Spreadsheets</h3><p class="tk-desc">VLOOKUP, pivot tables, formulas, charts.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">🤖</div><h3 class="tk-name" data-topic="Machine Learning Basics">ML Basics</h3><p class="tk-desc">Scikit-learn, linear regression, classification.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">📉</div><h3 class="tk-name" data-topic="Power BI / Tableau">Power BI / Tableau</h3><p class="tk-desc">Interactive dashboards and BI reports.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+      <div class="tk-card"><div class="tk-icon">🧠</div><h3 class="tk-name" data-topic="Agentic AI">Agentic AI</h3><p class="tk-desc">Autonomous AI agents, LLMs, memory, and tool use.</p><span class="tk-badge badge-foundation">Foundation</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="progress">
+  <div class="wrap">
+    <p class="s-label reveal">Live Progress — from study log</p>
+    <h2 class="sh reveal">Daily <em>Practice.</em></h2>
+    <div class="progress-grid">
+      <div class="pg-left reveal">
+        <div class="stat-row">
+          <div class="sbox"><span id="st-h">0</span><label>Hours</label></div>
+          <div class="sbox"><span id="st-s">0</span><label>Streak</label></div>
+          <div class="sbox"><span id="st-t">0</span><label>Topics</label></div>
+          <div class="sbox"><span id="st-n">0</span><label>Sessions</label></div>
+        </div>
+        <div class="skills-wrap">
+          <p class="s-label" style="margin-bottom:1rem">Visual Progress</p>
+          <div id="skills-grid"></div>
+        </div>
+      </div>
+      <div class="pg-right reveal">
+        <p class="s-label" style="margin-bottom:1rem">Activity Heatmap</p>
+        <p style="font-size:12px;color:var(--ghost);margin-bottom:.75rem">Darker = more hours. Last 30 days.</p>
+        <div id="heatmap"></div>
+        <p class="s-label" style="margin:2rem 0 1rem">Hours per Topic</p>
+        <p style="font-size:12px;color:var(--ghost);margin-bottom:.75rem">Total study hours by subject</p>
+        <div class="bars-wrap"><div id="bars"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap">
+    <p class="s-label reveal">Daily Practice</p>
+    <h2 class="sh reveal">Log a <em>Session.</em></h2>
+    <div class="log-grid">
+      <div class="log-form-wrap reveal">
+        <div class="log-form">
+          <div class="lf-row">
+            <div class="lf-group">
+              <label>Topic</label>
+              <select id="i-t">
+                <option value="">— pick one —</option>
+                <option>Python Basics</option>
+                <option>Pandas & NumPy</option>
+                <option>SQL</option>
+                <option>Data Visualisation</option>
+                <option>Statistics</option>
+                <option>Data Cleaning</option>
+                <option>Excel / Spreadsheets</option>
+                <option>Machine Learning Basics</option>
+                <option>Power BI / Tableau</option>
+                <option>Agentic AI</option>
+              </select>
+            </div>
+            <div class="lf-group">
+              <label>Hours</label>
+              <input type="number" id="i-h" min="0.5" max="12" step="0.5" placeholder="2">
+            </div>
+          </div>
+          <div class="lf-group">
+            <label>Note <span style="font-weight:400;opacity:.6">(optional)</span></label>
+            <input type="text" id="i-n" placeholder="What did you study?">
+          </div>
+          <button class="btn-lime full" onclick="addLog()">Log Session ✦</button>
+        </div>
+      </div>
+      <div class="log-feed-wrap reveal">
+        <div id="log-feed"></div>
+        <div id="log-empty" style="color:var(--ghost);font-size:14px;padding:2rem 0">No sessions yet — log your first one ✦</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="s-label reveal">Get In Touch</p>
+    <h2 class="sh reveal">Let's <em>talk.</em></h2>
+    <p class="contact-sub reveal">I'm <em>open to junior data analyst roles, internships, and collaborations</em> in London. If you're hiring or want to connect, reach out directly.</p>
+    <div class="contact-grid">
+      <div class="contact-form reveal">
+        <div class="cf-group"><label>Name</label><input type="text" id="c-name" placeholder="Your name"></div>
+        <div class="cf-group"><label>Email</label><input type="email" id="c-email" placeholder="your@email.com"></div>
+        <div class="cf-group"><label>Message</label><textarea id="c-msg" rows="4" placeholder="What's on your mind?"></textarea></div>
+        <button class="btn-lime full" onclick="sendMsg()">Send Message ✦</button>
+      </div>
+      <div class="contact-info reveal">
+        <a href="mailto:riteshrapal546@gmail.com" class="ci-card">✉ riteshrapal546@gmail.com</a>
+        <a href="tel:+447350190108" class="ci-card">📞 +44 7350 190108</a>
+        <a href="https://www.linkedin.com/in/ritesh-biswakarma-627a60246/" target="_blank" class="ci-card">💼 LinkedIn Profile</a>
+        <div class="ci-card">📍 London UB5 6LB, England 🇬🇧</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2025 Ritesh Biswakarma</span>
+    <span>Built with HTML · CSS · JS</span>
+    <span>London 🇬🇧</span>
+  </div>
+</footer>
+
+<div id="toast"><div id="td"></div><span id="tm"></span></div>
+
+<script src="./app.js"></script>
+</body>
+</html>
